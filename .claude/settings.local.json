@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:junegunn.github.io)",
+      "Bash(fzf --version)",
+      "WebFetch(domain:wezterm.org)",
+      "WebFetch(domain:quartz.jzhao.xyz)"
+    ]
+  },
+  "skipWebFetchPreflight": true
+}
